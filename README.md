@@ -770,6 +770,8 @@ For implementation details, see [FOR_DEVELOPER.md](FOR_DEVELOPER.md) and `specs/
 
 ---
 
+## Project Structure
+
 <details>
 <summary><b>Project Structure</b></summary>
 
